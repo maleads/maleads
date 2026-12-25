@@ -1,5 +1,5 @@
 # MALEADS 🇲🇦
-> **M**aroc **A**nnuaire **L**ocal d'**E**ntreprises **A**uthentifiées par les **D**onnées (JAL · BO) — Structurées (SEO)
+> **M**aroc **A**nnuaire **L**ocal d'**E**ntreprises **A**uthentifiées par les **D**onnées (JAL · BO) — **S**tructurées (SEO)
 
 **Le 1er accélérateur de visibilité digitale au Maroc.**
 Nous identifions automatiquement les entreprises nouvellement créées ou en mutation via les données
