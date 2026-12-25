@@ -42,7 +42,7 @@ existent, soient trouvées et conquièrent leurs premiers clients dès le lancem
 🌐 **maleads.ma**
 
 ## 🌐 Suivez-nous
-[TikTok](https://www.tiktok.com/@MALEADS) · [Instagram](https://www.instagram.com/maleads.ma) · [YouTube](https://www.youtube.com/@MALEADS) · [LinkedIn](https://www.linkedin.com/company/maleads)
+[TikTok](https://www.tiktok.com/@MALEADS) · [Instagram](https://www.instagram.com/ma_leads) · [YouTube](https://www.youtube.com/@MALEADS) · [LinkedIn](https://www.linkedin.com/company/agence-maleads)
 
 ---
 <sub>⚠️ Remplacez les liens `(#)` par vos vrais dépôts une fois créés. Ajustez la stack aux technologies réellement utilisées.</sub>
